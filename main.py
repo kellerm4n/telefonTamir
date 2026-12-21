@@ -1,1 +1,2 @@
 print("musti")
+print("emir")
