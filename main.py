@@ -1,2 +1,2 @@
 print("musti")
-print("emir")
+print("emir3233cik")
